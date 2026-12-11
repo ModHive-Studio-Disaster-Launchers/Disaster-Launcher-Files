@@ -7,5 +7,5 @@
 -better waiting screen
 -round summary
 -several balance changes
--поддержка латиницы
+-поддержка русского языка
 -*p~\\a~№l~`e~@t~/t~&e~|s~ *t~\\e~№s~`t~
